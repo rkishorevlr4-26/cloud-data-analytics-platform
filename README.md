@@ -1,5 +1,7 @@
 # ☁️ Cloud-Based E-Commerce Data Analytics Platform
 
+**🚀 Live Interactive BI Dashboard:** [Launch Cloud Analytics Dashboard](https://your-app-name.streamlit.app/)
+
 An end-to-end **Data Engineering & Business Intelligence** platform built on a **Medallion Architecture (`Bronze → Silver → Gold`)**, combining **AWS S3-ready Parquet data lakes**, automated **Data Quality Gates**, **SQL Star Schema dimensional modeling (`DuckDB` / AWS Athena compatible)**, **Docker** containerization, and **Power BI / Streamlit** executive analytics.
 
 ---
